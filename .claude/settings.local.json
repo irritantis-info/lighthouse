@@ -3,7 +3,11 @@
     "allow": [
       "Bash(gh --version)",
       "Bash(git --version)",
-      "Bash(brew --version)"
+      "Bash(brew --version)",
+      "WebFetch(domain:lighthouse-livid.vercel.app)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)"
     ]
   }
 }
